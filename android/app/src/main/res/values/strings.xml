@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">MFLAC 转换</string>
+    <string name="pick_dir">选择文件夹</string>
+    <string name="scan">自动扫描</string>
+    <string name="convert">开始转换</string>
+    <string name="select_all">全选</string>
+    <string name="empty">没有找到加密文件\n\n点“自动扫描”或“选择文件夹”</string>
+    <string name="hint_scan">扫描中…</string>
+</resources>

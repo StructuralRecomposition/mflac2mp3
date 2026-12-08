@@ -4,3 +4,7 @@ build/
 __pycache__/
 .DS_Store
 *.log
+android/.gradle/
+android/build/
+android/app/build/
+android/local.properties

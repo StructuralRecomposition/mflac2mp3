@@ -2,7 +2,8 @@
 
 [![ci](https://github.com/StructuralRecomposition/mflac2mp3/actions/workflows/ci.yml/badge.svg)](https://github.com/StructuralRecomposition/mflac2mp3/actions/workflows/ci.yml)
 
-把 QQ 音乐下载的加密音频（`.mflac` / `.mgg` / `.qmc*` / `.tkm` 等）还原成普通的 **FLAC / MP3 / WAV**，支持 **macOS、Windows、Linux**。
+把 QQ 音乐下载的加密音频（`.mflac` / `.mgg` / `.qmc*` / `.tkm` 等）还原成普通的 **FLAC / MP3 / WAV**。
+提供 **macOS / Windows / Linux 命令行**，以及 **Android 手机 App**。
 
 ```
 mflac2mp3 歌曲.mflac            # → 320k MP3
@@ -91,6 +92,29 @@ mflac2mp3 [选项] <文件或目录>...
 ```
 
 目录、文件可以混着传，自动跳过不认识的格式。
+
+## Android App
+
+`android/` 是原生 Kotlin App（minSdk 26，无第三方解密库），在手机上直接扫描并转换：
+
+- **自动扫描** QQ 音乐 / Download / Music 等目录（需"所有文件访问"权限），或 **选择文件夹**（SAF，只授权单个目录）
+- 列表实时标记 **可离线 / 需密钥**
+- 转换结果写入 `Music/QQMusicDecrypted`
+- 支持从文件管理器「分享」或「打开方式」把文件丢进来
+- 纯本地处理，不联网
+
+构建 / 安装：
+
+```bash
+cd android
+gradle :app:assembleDebug
+adb install -r app/build/outputs/apk/debug/app-debug.apk
+```
+
+CI 会在 Ubuntu 上跑单测并产出 APK（`.github/workflows/android.yml`，产物见 Actions artifacts）。
+
+**限制**：`musicex`（Mac ≥19.57 / Win ≥22.x）不把密钥写在文件里，App 无法离线解密，
+会明确提示改用电脑端。Android 客户端下载的老格式（`QTag` / `QMC1`）可完全离线转换。
 
 ## 密钥从哪来
 
