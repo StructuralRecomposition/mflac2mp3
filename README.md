@@ -1,5 +1,7 @@
 # mflac2mp3
 
+[![ci](https://github.com/StructuralRecomposition/mflac2mp3/actions/workflows/ci.yml/badge.svg)](https://github.com/StructuralRecomposition/mflac2mp3/actions/workflows/ci.yml)
+
 把 QQ 音乐下载的加密音频（`.mflac` / `.mgg` / `.qmc*` / `.tkm` 等）还原成普通的 **FLAC / MP3 / WAV**，支持 **macOS、Windows、Linux**。
 
 ```
