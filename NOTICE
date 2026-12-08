@@ -1,0 +1,23 @@
+mflac2mp3
+=========
+
+本项目是 dylan121322/qqmusic-decrypt 的跨平台封装。
+
+上游项目: https://github.com/dylan121322/qqmusic-decrypt
+上游版本: fc87c7a (2025-11-19)
+上游许可: GNU Affero General Public License v3.0
+
+本仓库中以下文件来自上游，未作修改：
+  - qqmusic_decrypt.py
+  - LICENSE
+  - TECHNICAL.md
+
+新增内容：
+  - mflac2mp3.py      跨平台命令行封装
+  - install-*.sh/.ps1 各平台安装脚本
+  - .github/          CI（三平台自测 + 打包）
+  - README.md
+
+依据 AGPL-3.0 第 5 条，本衍生作品同样以 AGPL-3.0 发布，完整源代码随仓库提供。
+
+本项目仅用于个人合法备份已购买/有权限访问的音频，不提供任何绕过付费墙的能力。
